@@ -1,23 +1,14 @@
-# 👨‍💻 Olá, eu sou a Maria Eduarda!
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DB87F7&width=435&lines=Bem+Vindo+ao+meu+GitHub+%E2%98%86" alt="Typing SVG" /></a>
 
-### 💻 Estudante de Desenvolvimento de Sistemas | Em constante aprendizado
-
-Seja bem-vindo(a) ao meu GitHub! 🚀
-
-Sou estudante do curso técnico de **Desenvolvimento de Sistemas na Escola Salote**, onde estou desenvolvendo meus conhecimentos em lógica de programação, linguagens de programação e desenvolvimento de sistemas.
-
-Atualmente, estou iniciando minha jornada com Python e aprofundando meus conhecimentos em desenvolvimento web com HTML e CSS. Meu objetivo é evoluir constantemente, desenvolver projetos práticos e construir minha carreira na área de tecnologia.
+Olá! eu sou a **Maria Eduarda** , estudante de **Técnico de Desenvolvimento de Sistemas e Informática**| São Paulo/SP
+Atualmente, estou iniciando minha jornada com Javascript e aprofundando meus conhecimentos em desenvolvimento web com HTML e CSS. Meu objetivo é evoluir constantemente, desenvolver projetos práticos e construir minha carreira na área de tecnologia.
 
 ---
-
-## 📚 Sobre mim
-
-- 🎓 Estudante de Técnico em Desenvolvimento de Sistemas na Escola Salote.
-- 🐍 Estudando Python por meio do Curso em Vídeo, com Gustavo Guanabara.
-- 🌐 Conhecimentos em HTML e CSS.
-- 🧠 Desenvolvendo habilidades em lógica de programação.
-- 🛠️ Tenho um projeto pessoal em desenvolvimento.
-- 📜 Possuo certificado de um curso realizado pelo SENAI, identificado como RCPD.
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DE71F7&width=435&lines=Me+conhe%C3%A7a+melhor+%3A" alt="Typing SVG" /></a>
+- **☆** Estudante de Técnico em Desenvolvimento de Sistemas na Escola E.E Professor Alberto Salotti e Estudante de Técnico de Informática na Associação Nossa Senhora de Fátima
+- **✧** Estudando JavaScript, HTML e CSS
+- **♪** Desenvolvendo habilidades em lógica de programação
+- **❤️** Possuo certificado de um curso de LGPD realizado
 
 ---
 
