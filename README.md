@@ -10,6 +10,6 @@
 
 Olá! eu sou **Eduarda Mendes** , estudante de **Técnico de Desenvolvimento de Sistemas e Informática**| São Paulo/SP. 
 Gosto muito de criar coisas novas e desenvolver protótipos para diversos sites, explorando novas tecnologias e aprendendo na prática.
-Atualmente, estou iniciando minha jornada com Javascript e aprofundando meus conhecimentos em desenvolvimento web com HTML e CSS. Meu objetivo é evoluir constantemente, desenvolver projetos práticos e construir minha carreira na área de Design Web.
+Atualmente, estou iniciando minha jornada com Javascript e aprofundando meus conhecimentos em desenvolvimento web com HTML e CSS. Meu objetivo é evoluir constantemente, desenvolver projetos práticos e construir minha carreira na área de Web Designer.
 
 ---
