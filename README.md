@@ -1,6 +1,6 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DB87F7&width=435&lines=Bem+Vindo+ao+meu+GitHub+%E2%98%86" alt="Typing SVG" /></a>
 
-Olá! eu sou a **Maria Eduarda** , estudante de **Técnico de Desenvolvimento de Sistemas e Informática**| São Paulo/SP
+Olá! eu sou a **Maria Eduarda** , estudante de **Técnico de Desenvolvimento de Sistemas e Informática**| São Paulo/SP. 
 Atualmente, estou iniciando minha jornada com Javascript e aprofundando meus conhecimentos em desenvolvimento web com HTML e CSS. Meu objetivo é evoluir constantemente, desenvolver projetos práticos e construir minha carreira na área de tecnologia.
 
 ---
